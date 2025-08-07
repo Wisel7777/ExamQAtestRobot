@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.3 on win32)" generated="2025-08-07T15:35:43.924307" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\wisem\Documents\ecole\M1gl\S2\QA test\examen\lab2\tests">
+<suite id="s1-s1" name="Customer Management Tests" source="C:\Users\wisem\Documents\ecole\M1gl\S2\QA test\examen\lab2\tests\customer_management_tests.robot">
+<test id="s1-s1-t1" name="Add New Customer Should Succeed" line="7">
+<kw name="Begin Web Test" owner="common" type="SETUP">
+<kw name="Open Login Page" owner="login_page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:35:44.799729" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/index.html'.</msg>
+<arg>${LOGIN_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-07T15:35:44.799277" elapsed="5.669112"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-07T15:35:50.469320" elapsed="0.048992"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-08-07T15:35:50.518699" elapsed="0.002409"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:35:44.798219" elapsed="5.723236"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:35:44.796936" elapsed="5.724687"/>
+</kw>
+<kw name="Valid Login" owner="common">
+<kw name="Input Email" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:35:50.524877" level="INFO">Typing text 'admin@robotframeworktutorial.com' into text field 'id=email-id'.</msg>
+<msg time="2025-08-07T15:36:00.780528" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-07T15:36:00.780999" level="FAIL">Element with locator 'id=email-id' not found.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-08-07T15:35:50.523996" elapsed="10.265229">Element with locator 'id=email-id' not found.</status>
+</kw>
+<arg>${VALID_USERNAME}</arg>
+<status status="FAIL" start="2025-08-07T15:35:50.523336" elapsed="10.266408">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Input Password" owner="login_page">
+<arg>${VALID_PASSWORD}</arg>
+<status status="NOT RUN" start="2025-08-07T15:36:00.790251" elapsed="0.000097"/>
+</kw>
+<kw name="Click Submit" owner="login_page">
+<status status="NOT RUN" start="2025-08-07T15:36:00.790613" elapsed="0.000065"/>
+</kw>
+<kw name="Verify Dashboard Page Loaded" owner="dashboard_page">
+<status status="NOT RUN" start="2025-08-07T15:36:00.790958" elapsed="0.000065"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:35:50.522646" elapsed="10.268568">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Add New Customer" owner="common">
+<arg>${CUSTOMER_FIRST_NAME}</arg>
+<arg>${CUSTOMER_LAST_NAME}</arg>
+<arg>${CUSTOMER_EMAIL}</arg>
+<arg>${CUSTOMER_CITY}</arg>
+<status status="NOT RUN" start="2025-08-07T15:36:00.792679" elapsed="0.000106"/>
+</kw>
+<kw name="End Web Test" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-07T15:36:00.794264" elapsed="2.481024"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:00.793600" elapsed="2.482092"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:35:44.795037" elapsed="18.481363">Element with locator 'id=email-id' not found.</status>
+</test>
+<test id="s1-s1-t2" name="Add Customer With Missing Fields Should Fail" line="15">
+<kw name="Begin Web Test" owner="common" type="SETUP">
+<kw name="Open Login Page" owner="login_page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:36:03.282677" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/index.html'.</msg>
+<arg>${LOGIN_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-07T15:36:03.282199" elapsed="3.122959"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-07T15:36:06.405957" elapsed="0.848636"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-08-07T15:36:07.255126" elapsed="0.003557"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:03.281783" elapsed="3.977125"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:03.281264" elapsed="3.977755"/>
+</kw>
+<kw name="Valid Login" owner="common">
+<kw name="Input Email" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:36:07.262630" level="INFO">Typing text 'admin@robotframeworktutorial.com' into text field 'id=email-id'.</msg>
+<msg time="2025-08-07T15:36:17.457712" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-07T15:36:17.458093" level="FAIL">Element with locator 'id=email-id' not found.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-08-07T15:36:07.262036" elapsed="10.198610">Element with locator 'id=email-id' not found.</status>
+</kw>
+<arg>${VALID_USERNAME}</arg>
+<status status="FAIL" start="2025-08-07T15:36:07.261067" elapsed="10.200509">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Input Password" owner="login_page">
+<arg>${VALID_PASSWORD}</arg>
+<status status="NOT RUN" start="2025-08-07T15:36:17.462048" elapsed="0.000084"/>
+</kw>
+<kw name="Click Submit" owner="login_page">
+<status status="NOT RUN" start="2025-08-07T15:36:17.462386" elapsed="0.000060"/>
+</kw>
+<kw name="Verify Dashboard Page Loaded" owner="dashboard_page">
+<status status="NOT RUN" start="2025-08-07T15:36:17.462659" elapsed="0.000087"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:36:07.260155" elapsed="10.202758">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Navigate To Customers Page" owner="dashboard_page">
+<status status="NOT RUN" start="2025-08-07T15:36:17.463662" elapsed="0.000068"/>
+</kw>
+<kw name="Click Add Customer" owner="customers_page">
+<status status="NOT RUN" start="2025-08-07T15:36:17.465036" elapsed="0.000115"/>
+</kw>
+<kw name="Submit Customer Form" owner="customers_page">
+<status status="NOT RUN" start="2025-08-07T15:36:17.465979" elapsed="0.000086"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Please fill out this field.</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2025-08-07T15:36:17.466534" elapsed="0.000080"/>
+</kw>
+<kw name="End Web Test" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-07T15:36:17.467919" elapsed="2.464881"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:17.467311" elapsed="2.465858"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:36:03.280273" elapsed="16.654553">Element with locator 'id=email-id' not found.</status>
+</test>
+<status status="FAIL" start="2025-08-07T15:35:43.985976" elapsed="35.952059"/>
+</suite>
+<suite id="s1-s2" name="Login Tests" source="C:\Users\wisem\Documents\ecole\M1gl\S2\QA test\examen\lab2\tests\login_tests.robot">
+<test id="s1-s2-t1" name="Valid Login Should Succeed" line="7">
+<kw name="Begin Web Test" owner="common" type="SETUP">
+<kw name="Open Login Page" owner="login_page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:36:19.983796" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/index.html'.</msg>
+<arg>${LOGIN_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-07T15:36:19.983183" elapsed="4.036066"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-07T15:36:24.019660" elapsed="0.053739"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-08-07T15:36:24.073982" elapsed="0.002572"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:19.982557" elapsed="4.094290"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:19.981646" elapsed="4.095367"/>
+</kw>
+<kw name="Valid Login" owner="common">
+<kw name="Input Email" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:36:24.080052" level="INFO">Typing text 'admin@robotframeworktutorial.com' into text field 'id=email-id'.</msg>
+<msg time="2025-08-07T15:36:34.255490" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-07T15:36:34.255825" level="FAIL">Element with locator 'id=email-id' not found.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-08-07T15:36:24.079359" elapsed="10.179073">Element with locator 'id=email-id' not found.</status>
+</kw>
+<arg>${VALID_USERNAME}</arg>
+<status status="FAIL" start="2025-08-07T15:36:24.078633" elapsed="10.180127">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Input Password" owner="login_page">
+<arg>${VALID_PASSWORD}</arg>
+<status status="NOT RUN" start="2025-08-07T15:36:34.259141" elapsed="0.000083"/>
+</kw>
+<kw name="Click Submit" owner="login_page">
+<status status="NOT RUN" start="2025-08-07T15:36:34.259450" elapsed="0.000050"/>
+</kw>
+<kw name="Verify Dashboard Page Loaded" owner="dashboard_page">
+<status status="NOT RUN" start="2025-08-07T15:36:34.259694" elapsed="0.000050"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:36:24.078095" elapsed="10.181793">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>Customer Service</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2025-08-07T15:36:34.260649" elapsed="0.000104"/>
+</kw>
+<kw name="End Web Test" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-07T15:36:34.262220" elapsed="2.450783"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:34.261698" elapsed="2.451699"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:36:19.979763" elapsed="16.735104">Element with locator 'id=email-id' not found.</status>
+</test>
+<test id="s1-s2-t2" name="Invalid Login Should Show Error Message" line="11">
+<kw name="Begin Web Test" owner="common" type="SETUP">
+<kw name="Open Login Page" owner="login_page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:36:36.719802" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/index.html'.</msg>
+<arg>${LOGIN_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-07T15:36:36.719355" elapsed="4.121475"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-07T15:36:40.841224" elapsed="0.055716"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-08-07T15:36:40.897375" elapsed="0.002978"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:36.718832" elapsed="4.181805"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:36.718170" elapsed="4.182616"/>
+</kw>
+<kw name="Input Email" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:36:40.903288" level="INFO">Typing text 'invalid@email.com' into text field 'id=email-id'.</msg>
+<msg time="2025-08-07T15:36:51.190897" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-4.png"&gt;&lt;img src="selenium-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-07T15:36:51.191286" level="FAIL">Element with locator 'id=email-id' not found.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-08-07T15:36:40.902778" elapsed="10.290933">Element with locator 'id=email-id' not found.</status>
+</kw>
+<arg>${INVALID_USERNAME}</arg>
+<status status="FAIL" start="2025-08-07T15:36:40.901805" elapsed="10.292278">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Input Password" owner="login_page">
+<arg>${INVALID_PASSWORD}</arg>
+<status status="NOT RUN" start="2025-08-07T15:36:51.195100" elapsed="0.000083"/>
+</kw>
+<kw name="Click Submit" owner="login_page">
+<status status="NOT RUN" start="2025-08-07T15:36:51.195507" elapsed="0.000043"/>
+</kw>
+<kw name="Error Message Should Be Visible" owner="login_page">
+<status status="NOT RUN" start="2025-08-07T15:36:51.195915" elapsed="0.000067"/>
+</kw>
+<kw name="End Web Test" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-07T15:36:51.197028" elapsed="2.470852"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:51.196545" elapsed="2.471823"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:36:36.717238" elapsed="16.952966">Element with locator 'id=email-id' not found.</status>
+</test>
+<status status="FAIL" start="2025-08-07T15:36:19.948800" elapsed="33.724822"/>
+</suite>
+<suite id="s1-s3" name="Search Tests" source="C:\Users\wisem\Documents\ecole\M1gl\S2\QA test\examen\lab2\tests\search_tests.robot">
+<test id="s1-s3-t1" name="Search For Existing Customer Should Return Results" line="7">
+<kw name="Begin Web Test" owner="common" type="SETUP">
+<kw name="Open Login Page" owner="login_page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:36:53.716976" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/index.html'.</msg>
+<arg>${LOGIN_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-07T15:36:53.716306" elapsed="3.929187"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-07T15:36:57.645870" elapsed="0.047337"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-08-07T15:36:57.693542" elapsed="0.002112"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:53.715526" elapsed="3.980382"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:36:53.713455" elapsed="3.982621"/>
+</kw>
+<kw name="Valid Login" owner="common">
+<kw name="Input Email" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:36:57.698185" level="INFO">Typing text 'admin@robotframeworktutorial.com' into text field 'id=email-id'.</msg>
+<msg time="2025-08-07T15:37:07.958235" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-5.png"&gt;&lt;img src="selenium-screenshot-5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-07T15:37:07.958813" level="FAIL">Element with locator 'id=email-id' not found.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-08-07T15:36:57.697733" elapsed="10.263896">Element with locator 'id=email-id' not found.</status>
+</kw>
+<arg>${VALID_USERNAME}</arg>
+<status status="FAIL" start="2025-08-07T15:36:57.697280" elapsed="10.265180">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Input Password" owner="login_page">
+<arg>${VALID_PASSWORD}</arg>
+<status status="NOT RUN" start="2025-08-07T15:37:07.963150" elapsed="0.000118"/>
+</kw>
+<kw name="Click Submit" owner="login_page">
+<status status="NOT RUN" start="2025-08-07T15:37:07.963559" elapsed="0.000068"/>
+</kw>
+<kw name="Verify Dashboard Page Loaded" owner="dashboard_page">
+<status status="NOT RUN" start="2025-08-07T15:37:07.963879" elapsed="0.000063"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:36:57.696708" elapsed="10.267454">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Add New Customer" owner="common">
+<arg>${CUSTOMER_FIRST_NAME}</arg>
+<arg>${CUSTOMER_LAST_NAME}</arg>
+<arg>${CUSTOMER_EMAIL}</arg>
+<arg>${CUSTOMER_CITY}</arg>
+<status status="NOT RUN" start="2025-08-07T15:37:07.965085" elapsed="0.000100"/>
+</kw>
+<kw name="Search For Customer" owner="customers_page">
+<arg>${CUSTOMER_FIRST_NAME}</arg>
+<status status="NOT RUN" start="2025-08-07T15:37:07.965844" elapsed="0.000089"/>
+</kw>
+<kw name="Verify Customer In Results" owner="customers_page">
+<arg>${CUSTOMER_FIRST_NAME} ${CUSTOMER_LAST_NAME}</arg>
+<status status="NOT RUN" start="2025-08-07T15:37:07.966383" elapsed="0.000074"/>
+</kw>
+<kw name="End Web Test" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-07T15:37:07.967706" elapsed="2.463098"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:37:07.967091" elapsed="2.463963"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:36:53.711468" elapsed="16.723895">Element with locator 'id=email-id' not found.</status>
+</test>
+<test id="s1-s3-t2" name="Search For Non-Existing Customer Should Return No Results" line="17">
+<kw name="Begin Web Test" owner="common" type="SETUP">
+<kw name="Open Login Page" owner="login_page">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:37:10.440686" level="INFO">Opening browser 'chrome' to base url 'https://automationplayground.com/crm/index.html'.</msg>
+<arg>${LOGIN_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-07T15:37:10.439868" elapsed="3.830233"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-07T15:37:14.270589" elapsed="0.057153"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-08-07T15:37:14.328285" elapsed="0.003538"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:37:10.439352" elapsed="3.892785"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:37:10.438757" elapsed="3.893539"/>
+</kw>
+<kw name="Valid Login" owner="common">
+<kw name="Input Email" owner="login_page">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-07T15:37:14.335386" level="INFO">Typing text 'admin@robotframeworktutorial.com' into text field 'id=email-id'.</msg>
+<msg time="2025-08-07T15:37:24.617820" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-6.png"&gt;&lt;img src="selenium-screenshot-6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-08-07T15:37:24.618250" level="FAIL">Element with locator 'id=email-id' not found.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="FAIL" start="2025-08-07T15:37:14.334852" elapsed="10.286569">Element with locator 'id=email-id' not found.</status>
+</kw>
+<arg>${VALID_USERNAME}</arg>
+<status status="FAIL" start="2025-08-07T15:37:14.334060" elapsed="10.287776">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Input Password" owner="login_page">
+<arg>${VALID_PASSWORD}</arg>
+<status status="NOT RUN" start="2025-08-07T15:37:24.622317" elapsed="0.000095"/>
+</kw>
+<kw name="Click Submit" owner="login_page">
+<status status="NOT RUN" start="2025-08-07T15:37:24.622683" elapsed="0.000067"/>
+</kw>
+<kw name="Verify Dashboard Page Loaded" owner="dashboard_page">
+<status status="NOT RUN" start="2025-08-07T15:37:24.623011" elapsed="0.000065"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:37:14.333276" elapsed="10.289985">Element with locator 'id=email-id' not found.</status>
+</kw>
+<kw name="Search For Customer" owner="customers_page">
+<arg>NonExistingCustomer</arg>
+<status status="NOT RUN" start="2025-08-07T15:37:24.624853" elapsed="0.000089"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<arg>No customers found</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="NOT RUN" start="2025-08-07T15:37:24.625362" elapsed="0.000067"/>
+</kw>
+<kw name="End Web Test" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-07T15:37:24.626671" elapsed="2.459489"/>
+</kw>
+<status status="PASS" start="2025-08-07T15:37:24.626079" elapsed="2.460383"/>
+</kw>
+<status status="FAIL" start="2025-08-07T15:37:10.437773" elapsed="16.650075">Element with locator 'id=email-id' not found.</status>
+</test>
+<status status="FAIL" start="2025-08-07T15:36:53.681836" elapsed="33.408759"/>
+</suite>
+<status status="FAIL" start="2025-08-07T15:35:43.927274" elapsed="103.177925"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="6" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="0" fail="6" skip="0">Tests</stat>
+<stat name="Customer Management Tests" id="s1-s1" pass="0" fail="2" skip="0">Tests.Customer Management Tests</stat>
+<stat name="Login Tests" id="s1-s2" pass="0" fail="2" skip="0">Tests.Login Tests</stat>
+<stat name="Search Tests" id="s1-s3" pass="0" fail="2" skip="0">Tests.Search Tests</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
